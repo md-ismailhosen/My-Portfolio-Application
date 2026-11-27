@@ -1,5 +1,4 @@
 
-import React from 'react';
 
 const Education = () => {
     const education = [
@@ -43,17 +42,13 @@ const Education = () => {
     return (
         <section
             id="education"
-            className="relative overflow-hidden bg-[#070d1b] px-4 py-20 text-white sm:px-8 lg:px-16 lg:py-28"
+            className="relative overflow-hidden bg-[#0A192F] px-4 py-20 text-white sm:px-8 lg:px-16 lg:py-28"
         >
-            {/* Background Effects */}
-            <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-blue-600/10 blur-[100px]" />
-            <div className="pointer-events-none absolute -right-32 bottom-10 h-72 w-72 rounded-full bg-purple-600/10 blur-[100px]" />
-
             <div className="relative mx-auto max-w-5xl">
 
                 {/* Section Header */}
                 <div className="mb-14 text-center">
-                    <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-500/10 px-4 py-2 text-sm text-blue-300">
+                    <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-[#0A192F] px-4 py-2 text-sm text-blue-300">
                         <i className="fa-solid fa-circle-user" />
                         My Academic Background
                     </div>
@@ -79,7 +74,7 @@ const Education = () => {
                     {education.map((item, index) => (
                         <article
                             key={item.title}
-                            className="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] p-5 shadow-xl shadow-black/10 backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-blue-400/40 hover:bg-white/[0.06] sm:p-8"
+                            className="group relative overflow-hidden rounded-2xl border border-white/10 bg-[#0A192F] p-5 shadow-xl shadow-black/10 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400/40 sm:p-8"
                         >
                             {/* Top Gradient Border */}
                             <div className="absolute left-0 top-0 h-1 w-full bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-500 opacity-70 transition-opacity group-hover:opacity-100" />
@@ -87,7 +82,7 @@ const Education = () => {
                             <div className="flex flex-col gap-5 sm:flex-row sm:gap-6">
 
                                 {/* Institution Icon */}
-                                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-blue-400/20 bg-blue-500/10 text-2xl text-blue-400 transition-colors group-hover:bg-blue-500/20">
+                                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-blue-400/20 bg-[#0A192F] text-2xl text-blue-400 transition-colors group-hover:bg-[#0A192F]">
                                     <i className={item.icon} />
                                 </div>
 
@@ -96,7 +91,7 @@ const Education = () => {
 
                                     {/* Type & Duration */}
                                     <div className="mb-3 flex flex-wrap items-center gap-3">
-                                        <span className="rounded-full border border-blue-400/20 bg-blue-500/10 px-3 py-1 text-xs font-medium text-blue-300">
+                                        <span className="rounded-full border border-blue-400/20 bg-[#0A192F] px-3 py-1 text-xs font-medium text-blue-300">
                                             {item.type}
                                         </span>
 
@@ -117,8 +112,8 @@ const Education = () => {
                                     </p>
 
                                     {/* Academic Result */}
-                                    <div className="mt-5 inline-flex items-center gap-3 rounded-xl border border-emerald-400/20 bg-emerald-400/[0.06] px-4 py-3">
-                                        <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-400/10 text-lg text-emerald-400">
+                                    <div className="mt-5 inline-flex items-center gap-3 rounded-xl border border-emerald-400/20 bg-[#0A192F] px-4 py-3">
+                                        <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-emerald-400/20 bg-[#0A192F] text-lg text-emerald-400">
                                             <i className="fa-solid fa-award" />
                                         </div>
 
@@ -145,7 +140,7 @@ const Education = () => {
                                             {item.subjects.map((subject) => (
                                                 <span
                                                     key={subject}
-                                                    className="rounded-lg border border-white/10 bg-slate-800/60 px-3 py-2 text-xs leading-5 text-slate-300 transition-colors hover:border-blue-400/30 hover:text-blue-300 sm:text-sm"
+                                                    className="rounded-lg border border-white/10 bg-[#0A192F] px-3 py-2 text-xs leading-5 text-slate-300 transition-colors hover:border-blue-400/30 hover:text-blue-300 sm:text-sm"
                                                 >
                                                     {subject}
                                                 </span>

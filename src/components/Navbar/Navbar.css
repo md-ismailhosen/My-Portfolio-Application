@@ -2,10 +2,10 @@
     text-decoration: underline;
 }
 .navbar-hover{
-    background-color: rgb(134, 24, 142);
+    background-color: #3730A3;
 }
 .hover:hover{
-    background-color: rgba(237, 135, 10, 0.97);
+    background-color: #312e81;
 }
 
 
@@ -27,7 +27,7 @@
 
         border-radius: 5px;
 
-        background: rgba(255, 255, 255, 0.08);
+        background: #0A192F;
 
         backdrop-filter: blur(14px);
         -webkit-backdrop-filter: blur(14px);

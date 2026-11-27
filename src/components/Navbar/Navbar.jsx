@@ -1,9 +1,7 @@
-import React, { use } from 'react';
+import { use } from 'react';
 import { Link, NavLink } from 'react-router';
 import './Navbar.css';
 import { AuthContext } from '../../context/AuthContext/AuthContext';
-import { auth } from '../../Firebase/Firebase.init';
-import Fotter from '../Footer/Footer';
 const Navbar = () => {
     const { user, signOutUser } = use(AuthContext)
 
@@ -21,6 +19,7 @@ const Navbar = () => {
 
     const links = <>
         <li><NavLink to="/">Home</NavLink></li>
+        <li><NavLink to="/about">About</NavLink></li>
         <li><NavLink to="/login">Login</NavLink></li>
         <li><NavLink to="/register">Register</NavLink></li>
         <li><NavLink to="/dashboard">Dashboard</NavLink></li>
@@ -28,7 +27,6 @@ const Navbar = () => {
         {
             user && <>
 
-                <li><NavLink to="/about">About</NavLink></li>
                 <li><NavLink to="/education">Education</NavLink></li>
                 <li><NavLink to="/skill">Skill</NavLink></li>
                 <li><NavLink to="/contact">Contact</NavLink></li>
@@ -41,15 +39,15 @@ const Navbar = () => {
     </>
     return (
         
-        <div className="nav-glass  navbar bg-base-100 shadow-sm ">
+        <div className="nav-glass navbar bg-[#0A192F] shadow-sm">
                 <div className=" navbar-start">
                     <div className="dropdown">
-                        <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
+                        <div tabIndex={0} role="button" className="btn bg-[#3730A3] text-white hover:bg-[#312e81] lg:hidden">
                             <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
                         </div>
                         <ul
                             tabIndex="-1"
-                            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                            className="menu menu-sm dropdown-content bg-[#0A192F] rounded-box z-1 mt-3 w-52 p-2 shadow">
                             {links}
                         </ul>
                     </div>
@@ -67,8 +65,8 @@ const Navbar = () => {
                 </div>
                 <div className="navbar-end">
                     {user ?
-                        <a onClick={handleSignOut} className="btn">Sign Out</a>
-                        : <Link className='btn' to="/login">Login</Link>}
+                        <a onClick={handleSignOut} className="btn bg-[#3730A3] text-white hover:bg-[#312e81]">Sign Out</a>
+                        : <Link className="btn bg-[#3730A3] text-white hover:bg-[#312e81]" to="/login">Login</Link>}
                 </div>
 
             </div>

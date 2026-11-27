@@ -23,7 +23,7 @@ function App() {
         </div>
         <button
           type="button"
-          className="counter"
+          className="counter rounded-lg bg-[#3730A3] px-4 py-2 text-white hover:bg-[#312e81]"
           onClick={() => setCount((count) => count + 1)}
         >
           Count is {count}

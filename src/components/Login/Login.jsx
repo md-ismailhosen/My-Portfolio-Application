@@ -1,5 +1,5 @@
 
-import React, { use } from 'react';
+import { use } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import Swal from 'sweetalert2';
 import { AuthContext } from '../../context/AuthContext/AuthContext';
@@ -35,7 +35,7 @@ const Login = () => {
                     text: 'Welcome back!',
                     confirmButtonText: 'Continue'
                 }).then(() => {
-                    navigate(location.state || '/');
+                    navigate(location.state?.from || '/');
                 });
             })
             .catch(error => {
@@ -64,7 +64,7 @@ const Login = () => {
                     text: 'Welcome back!',
                     confirmButtonText: 'Continue'
                 }).then(() => {
-                    navigate(location.state || '/');
+                    navigate(location.state?.from || '/');
                 });
             })
             .catch(error => {
@@ -92,7 +92,7 @@ const Login = () => {
                     text: 'Welcome back!',
                     confirmButtonText: 'Continue'
                 }).then(() => {
-                    navigate(location.state || '/');
+                    navigate(location.state?.from || '/');
                 });
             })
             .catch(error => {
@@ -145,7 +145,7 @@ const Login = () => {
 
 
     return (
-        <div className="reg-log reg register-form card bg-base-100 w-full mx-auto max-w-sm shrink-0 shadow-2xl">
+        <div className="reg-log reg register-form card bg-[#0A192F] w-full mx-auto max-w-sm shrink-0 shadow-2xl">
 
             <div className="card-body">
 
@@ -201,7 +201,7 @@ const Login = () => {
                 {/* Google Login */}
                 <button
                     onClick={handleGoogleSignIn}
-                    className="hover btn bg-white text-black border-[#e5e5e5]"
+                    className="hover btn border border-indigo-400/50 bg-[#3730A3] text-white hover:bg-[#312e81]"
                 >
                     <svg
                         aria-label="Google logo"
@@ -238,7 +238,7 @@ const Login = () => {
                 {/* GitHub Login */}
                 <button
                     onClick={handleGithubSignIn}
-                    className="hover btn bg-black text-white border-black"
+                    className="hover btn border border-indigo-400/50 bg-[#3730A3] text-white hover:bg-[#312e81]"
                 >
                     <svg
                         aria-label="GitHub logo"

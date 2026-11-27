@@ -1,5 +1,5 @@
 
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 const Contact = () => {
     const [formData, setFormData] = useState({
@@ -69,17 +69,12 @@ const Contact = () => {
     return (
         <section
             id="contact"
-            className="relative overflow-hidden bg-[#070d1b] px-4 py-20 text-white sm:px-8 lg:px-16 lg:py-28"
+            className="relative overflow-hidden bg-[#0A192F] px-4 py-20 text-white sm:px-8 lg:px-16 lg:py-28"
         >
-            {/* Background Effects */}
-            <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-blue-600/10 blur-[100px]" />
-
-            <div className="pointer-events-none absolute -right-32 bottom-10 h-72 w-72 rounded-full bg-purple-600/10 blur-[100px]" />
-
             <div className="relative mx-auto max-w-6xl">
                 {/* Section Header */}
                 <div className="mb-14 text-center">
-                    <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-500/10 px-4 py-2 text-sm text-blue-300">
+                    <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-[#0A192F] px-4 py-2 text-sm text-blue-300">
                         <i className="fa-solid fa-paper-plane" />
                         Get In Touch
                     </div>
@@ -104,7 +99,7 @@ const Contact = () => {
                 <div className="grid gap-8 lg:grid-cols-5">
                     {/* Contact Information */}
                     <div className="lg:col-span-2">
-                        <div className="h-full rounded-2xl border border-white/10 bg-white/[0.04] p-6 backdrop-blur-xl sm:p-8">
+                        <div className="h-full rounded-2xl border border-white/10 bg-[#0A192F] p-6 sm:p-8">
                             <h3 className="text-2xl font-bold">
                                 Contact Information
                             </h3>
@@ -130,9 +125,9 @@ const Contact = () => {
                                                 ? 'noopener noreferrer'
                                                 : undefined
                                         }
-                                        className="group flex items-center gap-4 rounded-xl border border-white/[0.06] bg-white/[0.02] p-4 transition hover:border-blue-400/30 hover:bg-blue-500/[0.05]"
+                                        className="group flex items-center gap-4 rounded-xl border border-white/[0.06] bg-[#0A192F] p-4 transition hover:border-blue-400/30 hover:bg-[#0A192F]"
                                     >
-                                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-blue-400/20 bg-blue-500/10 text-lg text-blue-400 transition group-hover:bg-blue-500/20">
+                                        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-blue-400/20 bg-[#0A192F] text-lg text-blue-400 transition group-hover:bg-[#0A192F]">
                                             <i className={item.icon} />
                                         </div>
 
@@ -152,7 +147,7 @@ const Contact = () => {
                             </div>
 
                             {/* Availability */}
-                            <div className="mt-8 rounded-xl border border-emerald-400/20 bg-emerald-400/[0.05] p-4">
+                            <div className="mt-8 rounded-xl border border-emerald-400/20 bg-[#0A192F] p-4">
                                 <p className="flex items-center gap-3 text-sm font-medium text-emerald-300">
                                     <i className="fa-solid fa-circle-check" />
                                     Open to Opportunities
@@ -171,7 +166,7 @@ const Contact = () => {
                     <div className="lg:col-span-3">
                         <form
                             onSubmit={handleSubmit}
-                            className="rounded-2xl border border-white/10 bg-white/[0.04] p-6 shadow-xl shadow-black/10 backdrop-blur-xl sm:p-8"
+                            className="rounded-2xl border border-white/10 bg-[#0A192F] p-6 shadow-xl shadow-black/10 sm:p-8"
                         >
                             <h3 className="text-2xl font-bold">
                                 Send Me a Message
@@ -199,7 +194,7 @@ const Contact = () => {
                                         value={formData.name}
                                         onChange={handleChange}
                                         placeholder="Enter your name"
-                                        className="w-full rounded-xl border border-white/10 bg-[#0b1224] px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-blue-400 focus:ring-2 focus:ring-blue-400/10"
+                                        className="w-full rounded-xl border border-white/10 bg-[#0A192F] px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-blue-400 focus:ring-2 focus:ring-blue-400/10"
                                     />
                                 </div>
 
@@ -220,7 +215,7 @@ const Contact = () => {
                                         value={formData.email}
                                         onChange={handleChange}
                                         placeholder="you@example.com"
-                                        className="w-full rounded-xl border border-white/10 bg-[#0b1224] px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-blue-400 focus:ring-2 focus:ring-blue-400/10"
+                                        className="w-full rounded-xl border border-white/10 bg-[#0A192F] px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-blue-400 focus:ring-2 focus:ring-blue-400/10"
                                     />
                                 </div>
 
@@ -241,7 +236,7 @@ const Contact = () => {
                                         value={formData.subject}
                                         onChange={handleChange}
                                         placeholder="What would you like to discuss?"
-                                        className="w-full rounded-xl border border-white/10 bg-[#0b1224] px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-blue-400 focus:ring-2 focus:ring-blue-400/10"
+                                        className="w-full rounded-xl border border-white/10 bg-[#0A192F] px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-blue-400 focus:ring-2 focus:ring-blue-400/10"
                                     />
                                 </div>
 
@@ -262,7 +257,7 @@ const Contact = () => {
                                         value={formData.message}
                                         onChange={handleChange}
                                         placeholder="Write your message here..."
-                                        className="w-full resize-y rounded-xl border border-white/10 bg-[#0b1224] px-4 py-3 text-sm leading-6 text-white outline-none transition placeholder:text-slate-500 focus:border-blue-400 focus:ring-2 focus:ring-blue-400/10"
+                                        className="w-full resize-y rounded-xl border border-white/10 bg-[#0A192F] px-4 py-3 text-sm leading-6 text-white outline-none transition placeholder:text-slate-500 focus:border-blue-400 focus:ring-2 focus:ring-blue-400/10"
                                     />
                                 </div>
                             </div>
@@ -270,7 +265,7 @@ const Contact = () => {
                             {/* Submit Button */}
                             <button
                                 type="submit"
-                                className="mt-6 inline-flex w-full items-center justify-center gap-3 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/20 transition hover:-translate-y-0.5 hover:from-blue-500 hover:to-indigo-500 focus:outline-none focus:ring-2 focus:ring-blue-400 sm:w-auto"
+                                className="mt-6 inline-flex w-full items-center justify-center gap-3 rounded-xl border border-indigo-400/50 bg-[#3730A3] px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-indigo-900/20 transition hover:-translate-y-0.5 hover:border-indigo-300 hover:bg-[#312e81] focus:outline-none focus:ring-2 focus:ring-indigo-400 sm:w-auto"
                             >
                                 Send Message
                                 <i className="fa-solid fa-paper-plane" />

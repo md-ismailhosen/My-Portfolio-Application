@@ -1,4 +1,3 @@
-import React from "react";
 import profileImage from '../images/ismail.JPG';
 export default function Dashboard() {
     const stats = [
@@ -6,13 +5,6 @@ export default function Dashboard() {
         { title: "GitHub Repo", value: "40+" },
         { title: "Technologies", value: "18+" },
         { title: "Experience", value: "2.5 Years" },
-    ];
-
-    const skills = [
-        { name: "React.js", level: "90%" },
-        { name: "JavaScript", level: "85%" },
-        { name: "Node.js", level: "75%" },
-        { name: "MongoDB", level: "70%" },
     ];
 
     const projects = [
@@ -84,7 +76,7 @@ export default function Dashboard() {
 
             </section>
             <section className=" rounded-t-[10px]">
-                <div className="rounded-t-[10px] min-h-screen bg-slate-950 text-white flex">
+                <div className="rounded-t-[10px] min-h-screen bg-[#0A192F] text-white flex">
 
                     {/* Sidebar */}
                     {/* <aside className="w-64 h-50 bg-slate-900 p-6 hidden lg:block">
@@ -116,7 +108,7 @@ export default function Dashboard() {
             </aside>  */}
 
                     {/* Main */}
-                    <main className="border-t-2 border-cyan-500 flex-1 p-6 bg-gray-700">
+                    <main className="border-t-2 border-cyan-500 flex-1 p-6 bg-[#0A192F]">
                         {/* Header */}
                         <div className="flex justify-between items-center mb-10">
                             <div>
@@ -129,7 +121,7 @@ export default function Dashboard() {
                                 </p>
                             </div>
 
-                            <button className=" border-2 border-cyan-400 shadow-lg shadow-cyan-400/50 bg-cyan-500 text-black px-5 py-3 rounded-xl font-semibold hover:bg-cyan-400">
+                            <button className="border-2 border-indigo-400 shadow-lg shadow-indigo-900/40 bg-[#3730A3] text-white px-5 py-3 rounded-xl font-semibold hover:bg-[#312e81]">
                                 Download CV
                             </button>
                         </div>
@@ -139,7 +131,7 @@ export default function Dashboard() {
                             {stats.map((item, index) => (
                                 <div
                                     key={index}
-                                    className="project border-2 border-cyan-400 shadow-lg shadow-cyan-400/50 bg-slate-900 p-6 rounded-2xl shadow-lg"
+                                    className="project border-2 border-cyan-400 shadow-lg shadow-cyan-400/50 bg-[#0A192F] p-6 rounded-2xl shadow-lg"
                                 >
                                     <p className="text-slate-400">
                                         {item.title}
@@ -155,7 +147,7 @@ export default function Dashboard() {
 
                         {/* Skills */}
                         {/* Skills Section */}
-                        <div className="  bg-slate-900 p-8 rounded-2xl mb-10 ">
+                        <div className="bg-[#0A192F] p-8 rounded-2xl mb-10">
                             <h3 className="text-3xl font-bold mb-8 text-cyan-400">
                                 Skills Progress
                             </h3>
@@ -195,7 +187,7 @@ export default function Dashboard() {
                                                     </span>
                                                 </div>
 
-                                                <div className="w-full h-4 bg-slate-800 rounded-full overflow-hidden">
+                                                <div className="w-full h-4 bg-[#0A192F] rounded-full overflow-hidden">
                                                     <div
                                                         className="h-full bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full transition-all duration-700"
                                                         style={{ width: skill.level }}
@@ -240,7 +232,7 @@ export default function Dashboard() {
                                                     </span>
                                                 </div>
 
-                                                <div className="w-full h-4 bg-slate-800 rounded-full overflow-hidden">
+                                                <div className="w-full h-4 bg-[#0A192F] rounded-full overflow-hidden">
                                                     <div
                                                         className="h-full bg-gradient-to-r from-purple-400 to-pink-500 rounded-full transition-all duration-700"
                                                         style={{ width: skill.level }}
@@ -255,14 +247,14 @@ export default function Dashboard() {
                         </div>
 
                         {/* Projects */}
-                        <div className="project-card bg-slate-800 ">
+                        <div className="project-card bg-[#0A192F]">
                             <h3 className="text-3xl font-bold mb-6">
                                 Recent Projects
                             </h3>
 
                             <div className=" grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
                                 {projects.map((project, index) => (
-                                    <div key={index} className="project bg-slate-900 rounded-2xl overflow-hidden shadow-lg">
+                                    <div key={index} className="project bg-[#0A192F] rounded-2xl overflow-hidden shadow-lg">
                                         <div>
                                             <img
                                                 src={project.image}
@@ -277,7 +269,7 @@ export default function Dashboard() {
                                                     {project.title}
                                                 </h4>
 
-                                                <span className="bg-cyan-500/20 text-cyan-400 px-3 py-1 rounded-full text-sm">
+                                                <span className="border border-cyan-500/30 bg-[#0A192F] text-cyan-400 px-3 py-1 rounded-full text-sm">
                                                     {project.status}
                                                 </span>
 
@@ -290,13 +282,13 @@ export default function Dashboard() {
 
 
                                             <div className="flex gap-4 mt-6">
-                                                <button className="bg-cyan-500 text-black px-4 py-2 rounded-xl font-semibold">
+                                                <button className="border border-indigo-400/50 bg-[#3730A3] text-white px-4 py-2 rounded-xl font-semibold hover:bg-[#312e81]">
                                                     Live Demo
 
                                                 </button>
 
 
-                                                <button className="border border-slate-700 px-4 py-2 rounded-xl">
+                                                <button className="border border-indigo-400/50 bg-[#3730A3] text-white px-4 py-2 rounded-xl hover:bg-[#312e81]">
                                                     GitHub
                                                 </button>
                                             </div>

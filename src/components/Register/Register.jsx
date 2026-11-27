@@ -1,5 +1,5 @@
 
-import React, { use } from 'react';
+import { use } from 'react';
 import { Link } from 'react-router';
 import Swal from 'sweetalert2';
 import { AuthContext } from '../../context/AuthContext/AuthContext';
@@ -44,7 +44,7 @@ const Register = () => {
     };
 
     return (
-        <div className="reg-log reg register-form card bg-base-100 w-full mx-auto max-w-sm shrink-0 shadow-2xl reg-form">
+        <div className="reg-log reg register-form card bg-[#0A192F] w-full mx-auto max-w-sm shrink-0 shadow-2xl reg-form">
             <div className="card-body">
 
                 <h1 className="text-5xl font-bold">

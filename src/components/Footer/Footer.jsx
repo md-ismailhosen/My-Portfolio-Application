@@ -1,11 +1,10 @@
 
-import React from 'react';
 import { Link } from 'react-router';
 
 const Footer = () => {
     return (
         <div className="footer">
-            <footer className="bg-gray-950/70 border-t border-slate-800/80 backdrop-blur-sm text-gray-300 text-sm">
+            <footer className="bg-[#0A192F] border-t border-slate-800/80 text-gray-300 text-sm">
                 <div className="px-4 sm:px-6 lg:px-8 py-10">
                     <div className="grid gap-10 md:grid-cols-[2fr_1fr_1fr] lg:grid-cols-[2fr_1fr_1fr_1fr]">
 
@@ -23,7 +22,7 @@ const Footer = () => {
                                 (also appearing online as{' '}
                                 <span className="italic">Magnet Ismail</span>
                                 ). Software Engineer and Professional Web
-                                &amp; App Developer focused on scalable
+                                 App Developer focused on scalable
                                 full-stack applications, modern mobile
                                 solutions, and cloud technologies.
                             </p>
